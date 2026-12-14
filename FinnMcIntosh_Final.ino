@@ -28,7 +28,7 @@ int scales[2][7] = {
   };
 
 void setup() {
-  // put your setup code here, to run once:
+  // pinModes and trill Square set up
   pinMode(modePin, INPUT);
   pinMode(bypassPin, INPUT);
   pinMode(bypassLed, OUTPUT);
